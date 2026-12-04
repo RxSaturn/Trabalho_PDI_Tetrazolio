@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this code or the Phaseolus vulgaris tetrazolium dataset, please cite it using these metadata."
+type: software
+title: "Avaliação de Métodos de Visão Computacional para Análise de Viabilidade em Sementes: Estudo em Feijão Comum (Classical DIP v3)"
+version: "3.0.0"
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com"
+authors:
+  - family-names: "Fernandes"
+    given-names: "Henrique Augusto Gonçalves"
+    email: "henriqueag.fernandes@proton.me"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus Bambuí"
+  - family-names: "Lima"
+    given-names: "João Pedro Rodrigues de"
+    email: "joaoprl77@gmail.com"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus Bambuí"
+  - family-names: "Pimentel"
+    given-names: "Henrique Evangelista"
+    email: "henriqueevangelistapimentel@gmail.com"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus Bambuí"
+  - family-names: "Dias"
+    given-names: "Gustavo Silveira"
+    email: "gustavodiassilveira7@gmail.com"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus Bambuí"
+  - family-names: "Oliveira"
+    given-names: "Bruno Alberto Soares"
+    email: "bruno.oliveira@ifmg.edu.br"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus Bambuí"
+keywords:
+  - "digital image processing"
+  - "tetrazolium test"
+  - "Phaseolus vulgaris"
+  - "seed viability"
+  - "computer vision"
+  - "open science"
+preferred-citation:
+  type: book-chapter
+  title: "Avaliação de Métodos de Visão Computacional para Análise de Viabilidade em Sementes: Estudo em Feijão Comum"
+  year: 2026
+  collection-title: "Jornada Científica 2026 – XVIII Semana de Ciência e Tecnologia do IFMG – Campus Bambuí"
+  institution:
+    name: "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais (IFMG) – Campus Bambuí"
+  authors:
+    - family-names: "Fernandes"
+      given-names: "Henrique Augusto Gonçalves"
+    - family-names: "Lima"
+      given-names: "João Pedro Rodrigues de"
+    - family-names: "Pimentel"
+      given-names: "Henrique Evangelista"
+    - family-names: "Dias"
+      given-names: "Gustavo Silveira"
+    - family-names: "Oliveira"
+      given-names: "Bruno Alberto Soares"
