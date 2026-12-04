@@ -76,7 +76,7 @@ As **4 fotografias reais de laboratório** (capturadas por smartphone sobre folh
 
 ```bash
 # 1. Clone o repositório
-git clone RxSaturn/Trabalho_PDI_Tetrazolio.git && cd Trabalho_PDI_Tetrazolio
+git clone git clone https://github.com && cd Trabalho_PDI_Tetrazolio
 
 # 2. Instale as dependências enxutas (somente CPU)
 pip install -r requirements.txt
